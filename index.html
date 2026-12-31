@@ -70,6 +70,12 @@ h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:30px 0 2px;text-al
 .hero .tw use:nth-child(2){animation-delay:.8s}.hero .tw use:nth-child(3){animation-delay:1.5s}
 @keyframes twk{0%,100%{opacity:.25;transform:scale(.6)}50%{opacity:1;transform:scale(1.15) rotate(20deg)}}
 @media (prefers-reduced-motion:reduce){.hero,.hero *{animation:none!important}}
+.tn{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin:0 0 6px}
+.tn button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:50px;padding:11px 0;font:inherit;font-weight:700;font-size:11px;cursor:pointer;transition:.2s}
+.tn button.on{background:var(--accent);border-color:var(--accent);color:#fff;box-shadow:0 8px 14px -8px rgba(232,88,143,.7)}
+.tcount{text-align:center;color:var(--accent2);font-weight:700;font-size:13px}
+.tip{background:var(--bg2);border-radius:16px;padding:10px 14px;font-size:13px;line-height:1.4;color:var(--ink);margin-top:10px}
+.tip b{color:var(--accent2)}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><defs>
 <linearGradient id="gE" x1="0" x2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#f06a0e"/></linearGradient>
@@ -82,6 +88,8 @@ h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:30px 0 2px;text-al
 <symbol id="b-K" viewBox="0 0 60 100"><rect x="13" y="3" width="20" height="6" rx="3" fill="#bcd8ec"/><rect x="21" y="7" width="17" height="12" rx="3" fill="#bcd8ec"/><rect x="19" y="18" width="22" height="9" rx="2" fill="#d4e6f2"/><rect x="8" y="26" width="44" height="70" rx="17" fill="url(#gK)"/><rect x="15" y="43" width="28" height="3.500" rx="1.500" fill="#b3121b"/><rect x="13" y="49" width="32" height="3.500" rx="1.500" fill="#b3121b"/><rect x="15" y="58" width="30" height="3" rx="1" fill="#fff" opacity=".9"/><rect x="21" y="65" width="26" height="17" rx="1" fill="#dfe6ec"/><path d="M14 84c5-6 12-8 20-6" stroke="#f7c797" stroke-width="3" fill="none" stroke-linecap="round"/><rect x="12" y="34" width="3.500" height="56" rx="1.700" fill="#fff" opacity=".28"/></symbol>
 <symbol id="b-P" viewBox="0 0 60 100"><rect x="18" y="3" width="24" height="16" rx="4" fill="#e7a9c0"/><rect x="21" y="18" width="18" height="5" fill="#d98fab"/><rect x="9" y="22" width="42" height="74" rx="13" fill="url(#gP)" stroke="#ecd0b5"/><rect x="15" y="46" width="30" height="38" rx="5" fill="#fff"/><path d="M30 53c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z" fill="#e7a9c0"/><rect x="20" y="74" width="20" height="2.500" rx="1" fill="#e7a9c0"/><rect x="13" y="30" width="3.500" height="58" rx="1.700" fill="#fff" opacity=".2"/></symbol>
 <symbol id="b-W" viewBox="0 0 60 100"><rect x="10" y="3" width="26" height="6" rx="3" fill="#f08cb2"/><rect x="25" y="8" width="9" height="7" fill="#f08cb2"/><rect x="22" y="14" width="16" height="7" rx="1.500" fill="#fbc6da"/><rect x="9" y="20" width="42" height="76" rx="12" fill="#fff" stroke="#f1c4d6" stroke-width="1.500"/><rect x="9.800" y="54" width="40.400" height="20" fill="#fde1ec"/><path d="M30 58c3 4 4.500 6.500 4.500 8.500a4.500 4.500 0 0 1-9 0c0-2 1.500-4.500 4.500-8.500z" fill="#f08cb2"/><rect x="13" y="28" width="3" height="60" rx="1.500" fill="#f8d3e1" opacity=".8"/></symbol>
+<symbol id="b-A" viewBox="0 0 60 100"><defs><linearGradient id="gA" x1="0" x2="1"><stop offset="0" stop-color="#8fd873"/><stop offset=".5" stop-color="#56b845"/><stop offset="1" stop-color="#3a9a36"/></linearGradient><linearGradient id="gS" x1="0" x2="1"><stop offset="0" stop-color="#a9afb5"/><stop offset=".45" stop-color="#f1f3f4"/><stop offset="1" stop-color="#a3a9af"/></linearGradient></defs><rect x="25" y="2" width="10" height="26" rx="5" fill="#f6f6f4" stroke="#e1e1de"/><rect x="19" y="26" width="22" height="6" rx="1" fill="url(#gS)"/><path d="M21 27v5M24 27v5M27 27v5M30 27v5M33 27v5M36 27v5M39 27v5" stroke="#8d949a" stroke-width=".6"/><path d="M20 32h20l1.500 7H18.500z" fill="url(#gS)"/><path d="M18.500 39C10 42 9 48 9 54V94Q9 97 12 97H48Q51 97 51 94V54C51 48 50 42 41.500 39Z" fill="url(#gA)"/><rect x="21" y="50" width="18" height="2.600" rx="1" fill="#fff" opacity=".9"/><text x="29" y="71" text-anchor="middle" font-size="19" font-weight="700" fill="#fff" font-family="Georgia,serif">10+</text><path d="M9 77H51V94Q51 97 48 97H12Q9 97 9 94Z" fill="#eef2ee"/><rect x="9" y="77" width="42" height="4.500" fill="#b9e04a"/><rect x="13" y="85" width="30" height="1.800" fill="#2b3a2b"/><rect x="13" y="89" width="24" height="1.500" fill="#59705a"/><rect x="13" y="43" width="3" height="30" rx="1.500" fill="#fff" opacity=".3"/></symbol>
+<symbol id="b-T" viewBox="0 0 60 100"><defs><linearGradient id="gTu" x1="0" x2="1"><stop offset="0" stop-color="#d7d8e6"/><stop offset=".35" stop-color="#f4f4f9"/><stop offset="1" stop-color="#cfd0df"/></linearGradient></defs><rect x="16" y="3" width="28" height="12" rx="2.500" fill="#3dbdc1"/><path d="M14 15H46L41 87H19Z" fill="url(#gTu)" stroke="#c6c7d6" stroke-width=".8"/><path d="M33.500 21H37L36 80H32.500Z" fill="#d4202a"/><rect x="19" y="18.500" width="8" height="6" fill="#2d2d33"/><path d="M19 24.500L27 18.500V24.500Z" fill="#d4202a"/><text transform="translate(28 78) rotate(-90)" font-size="6.200" font-weight="700" fill="#4b4b5c" font-family="Arial,sans-serif">Tretinoin Gel</text><text transform="translate(22 78) rotate(-90)" font-size="5" font-weight="700" fill="#6a6a7c" font-family="Arial,sans-serif">A-Ret 0.025%</text><rect x="19" y="87" width="22" height="10" rx="1" fill="#fff" stroke="#dcdce6" stroke-width=".8"/><path d="M22 88v8M25 88v8M28 88v8M31 88v8M34 88v8M37 88v8" stroke="#dcdce6" stroke-width=".8"/><path d="M17 20L19 80" stroke="#fff" stroke-width="2.500" opacity=".7" stroke-linecap="round"/></symbol>
 <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></symbol>
 <symbol id="moon" viewBox="0 0 24 24"><path d="M20 14.500A8 8 0 0 1 9.500 4a8 8 0 1 0 10.500 10.500z"/></symbol>
 <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2c.6 5.500 4.500 9.400 10 10-5.500.6-9.400 4.500-10 10-.6-5.500-4.500-9.400-10-10 5.500-.6 9.400-4.500 10-10z"/></symbol>
@@ -112,7 +120,7 @@ h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:30px 0 2px;text-al
 <path d="M86 121Q97 111 108 120M132 120Q143 111 154 121" stroke="#2b1810" stroke-width="2.600" fill="none" stroke-linecap="round"/><path d="M86 121L82 118M154 121L158 118" stroke="#2b1810" stroke-width="2" stroke-linecap="round"/>
 <path d="M85 107Q97 102 110 106M130 106Q143 102 155 107" stroke="#2b1810" stroke-width="2.600" fill="none" stroke-linecap="round"/>
 <path d="M117 139Q120 142 123 139" stroke="#8f512f" stroke-width="2" fill="none" stroke-linecap="round"/>
-<path d="M108 149Q120 151 132 149Q129 164 120 164Q111 164 108 149Z" fill="#c65f6e"/><path d="M110 150Q120 152.500 130 150Q128 155 120 155Q112 155 110 150Z" fill="#fff"/><ellipse cx="120" cy="160.500" rx="5" ry="2.800" fill="#f08a9a"/>
+<path d="M109 152Q114 148.500 120 151Q126 148.500 131 152Q126 162 120 162Q114 162 109 152Z" fill="#d9707f"/><path d="M110 153Q120 159.500 130 153" stroke="#a8404f" stroke-width="1.800" fill="none" stroke-linecap="round"/>
 <g fill="rgba(255,255,255,.18)" stroke="#a9aebd" stroke-width="2"><ellipse cx="96" cy="124" rx="22" ry="15.500" transform="rotate(8 96 124)"/><ellipse cx="144" cy="124" rx="22" ry="15.500" transform="rotate(-8 144 124)"/></g><path d="M86 116Q92 113 98 114M134 114Q140 113 146 116" stroke="#fff" stroke-width="1.800" fill="none" stroke-linecap="round" opacity=".8"/>
 <path d="M117 122Q120 118.500 123 122M75 121L67 119M165 121L173 119" stroke="#a9aebd" stroke-width="2" fill="none" stroke-linecap="round"/>
 <path d="M64 98C58 60 94 30 128 34C166 36 186 68 176 98C160 87 90 85 64 98Z" fill="url(#plaid)"/>
@@ -128,7 +136,9 @@ h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:30px 0 2px;text-al
 <div class="days" id="days"></div>
 <div class="card" id="card"><div class="top"><small id="wl"></small><h2 id="dn"></h2><span class="badge" id="st"></span></div>
 <div class="meter"><i id="bar"></i></div><div class="mlab"><span>Today’s glow</span><span id="pct"></span></div>
-<div class="slots" id="slots"></div><div class="msg" id="msg"></div></div>
+<div class="slots" id="slots"></div><div class="tip" id="tip"></div><div class="msg" id="msg"></div></div>
+<h3>Tretinoin nights</h3><p class="hint">Tap the nights you use it. Add nights slowly.</p>
+<div class="tn" id="tn"></div><div class="tcount" id="tc"></div>
 <h3>Your shelf</h3><p class="hint">Tap a bottle to see which days you use it</p>
 <div class="shelf" id="shelf"></div>
 <div class="foot"><span id="prog"></span><button id="reset"><svg class="i"><use href="#reset"/></svg>Reset week</button></div>
@@ -137,25 +147,26 @@ h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:30px 0 2px;text-al
 var PR={
 G:{n:"Golden Glow exfoliating gel",s:"Golden Glow gel",d:"Turmeric, carrot, alpha arbutin"},
 GL:{n:"Golden Glow lotion",s:"Golden Glow lotion",d:"Carrot oil, turmeric, glutathione, SPF 55"},
-E:{n:"Empirical Glow body wash",s:"Empirical Glow wash",d:"Vitamin C and glycolic acid"},
-K:{n:"Advanced Korean Skin lotion",s:"Advanced Korean Skin",d:"Tranexamic, kojic and azelaic acids, ceramides"},
 P:{n:"Plain moisturizer",s:"Plain moisturizer",d:"Nivea, Vaseline, whatever you have"},
-W:{n:"Plain gentle wash",s:"Plain gentle wash",d:"Your gentle everyday wash"}};
-var ORDER=["G","GL","E","K","P","W"];
+W:{n:"Plain gentle wash",s:"Plain gentle wash",d:"Your gentle everyday wash"},
+A:{n:"Anua Azelaic Acid 10",s:"Anua Azelaic 10",d:"Azelaic acid and hyaluron serum, nightly"},
+T:{n:"Tretinoin gel",s:"Tretinoin gel",d:"Pea-sized, on a dry face"}};
+var ORDER=["G","GL","P","W","A","T"];
 var DN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],D=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
-var G="G",E="E",K="K",P="P",W="W",GL="GL";
+var G="G",W="W",P="P",GL="GL",N=4;
 var R=[[
-[G,P,P,"Active wash only"],[G,P,P,"Active wash only"],[W,K,P,"Gentle day lotion only"],[W,P,P,"100% true rest day"],[E,P,P,"Active wash only"],[W,K,GL,"Active lotion day"],[W,P,P,"100% true rest day"]],[
-[G,P,GL,"Golden Glow day"],[G,P,P,"Active wash only"],[W,K,GL,"Active lotion day"],[W,P,P,"Rest day"],[E,P,GL,"Empirical + night lotion"],[E,K,P,"Empirical + day lotion"],[W,P,P,"Rest day"]]];
+[G,P,P,"Golden Glow wash"],[G,P,P,"Golden Glow wash"],[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"]],[
+[G,P,GL,"Golden Glow day"],[G,P,P,"Golden Glow wash"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"],[W,P,P,"Rest day"]]];
 function I(n){return '<svg class="i"><use href="#'+n+'"/></svg>'}
 function B(p){return '<svg viewBox="0 0 60 100"><use href="#b-'+p+'"/></svg>'}
-var S={w:0,d:0,f:null},C={},lab=[["sun","Shower wash"],["sun","Morning lotion"],["moon","Night lotion"]];
+var S={w:0,d:0,f:null},C={},TN=[0,3],lab=[["sun","Shower wash"],["sun","Morning lotion"],["moon","Night lotion"],["moon","Face night"]];
 var t=(new Date().getDay()+6)%7;S.d=t;
-try{C=JSON.parse(localStorage.getItem("glowC3")||"{}");var s=JSON.parse(localStorage.getItem("glowS3")||"{}");if(s.w!==undefined)S.w=s.w}catch(e){}
-function save(){try{localStorage.setItem("glowC3",JSON.stringify(C));localStorage.setItem("glowS3",JSON.stringify({w:S.w}))}catch(e){}}
+try{C=JSON.parse(localStorage.getItem("glowC4")||"{}");var s=JSON.parse(localStorage.getItem("glowS4")||"{}");if(s.w!==undefined)S.w=s.w;var tt=JSON.parse(localStorage.getItem("glowT4")||"null");if(tt)TN=tt}catch(e){}
+function save(){try{localStorage.setItem("glowC4",JSON.stringify(C));localStorage.setItem("glowS4",JSON.stringify({w:S.w}));localStorage.setItem("glowT4",JSON.stringify(TN))}catch(e){}}
 function k(w,d,i){return w+"-"+d+"-"+i}
-function cnt(w,d){var n=0;for(var i=0;i<3;i++)if(C[k(w,d,i)])n++;return n}
-function uses(w,p){var a=[];for(var d=0;d<7;d++){var r=R[w][d];if(r[0]==p||r[1]==p||r[2]==p)a.push(d)}return a}
+function prod(w,d,i){return i==3?(TN.indexOf(d)>-1?"T":"A"):R[w][d][i]}
+function cnt(w,d){var n=0;for(var i=0;i<N;i++)if(C[k(w,d,i)])n++;return n}
+function uses(w,p){var a=[];for(var d=0;d<7;d++){for(var i=0;i<N;i++)if(prod(w,d,i)==p){a.push(d);break}}return a}
 function burst(el){var r=el.getBoundingClientRect(),c=document.getElementById("card").getBoundingClientRect();
 for(var i=0;i<7;i++){var s=document.createElement("span");s.className="sp";s.innerHTML=I("spark");s.firstChild.style.fill="currentColor";
 s.style.left=(r.left-c.left+r.width-30)+"px";s.style.top=(r.top-c.top+10)+"px";
@@ -164,28 +175,33 @@ document.getElementById("card").appendChild(s);setTimeout(function(x){x.remove()
 function render(){
 document.querySelectorAll("#weeks button").forEach(function(b){b.className=b.dataset.w==S.w?"on":""});
 var hit=S.f?uses(S.w,S.f):[];
-var h="";D.forEach(function(x,i){h+='<button class="day'+(i==S.d?' on':'')+(i==t?' today':'')+(cnt(S.w,i)==3?' full':'')+(hit.indexOf(i)>-1?' hit':'')+'" data-d="'+i+'">'+x+'<span class="d">'+I("check")+'</span></button>'});
+var h="";D.forEach(function(x,i){h+='<button class="day'+(i==S.d?' on':'')+(i==t?' today':'')+(cnt(S.w,i)==N?' full':'')+(hit.indexOf(i)>-1?' hit':'')+'" data-d="'+i+'">'+x+'<span class="d">'+I("check")+'</span></button>'});
 document.getElementById("days").innerHTML=h;
-var r=R[S.w][S.d],rest=/rest/i.test(r[3]);
+var r=R[S.w][S.d],tret=TN.indexOf(S.d)>-1,rest=/rest/i.test(r[3])&&!tret;
 document.getElementById("card").className="card"+(rest?" rest":"");
 document.getElementById("wl").textContent="Week "+(S.w+1);
 document.getElementById("dn").textContent=DN[S.d];
-document.getElementById("st").innerHTML=I(rest?"leaf":"spark")+r[3];
-var sl="";for(var i=0;i<3;i++){var p=r[i];sl+='<button class="slot'+(C[k(S.w,S.d,i)]?' done':'')+'" data-i="'+i+'"><span class="bottle">'+B(p)+'</span><span class="t"><small>'+I(lab[i][0])+lab[i][1]+'</small><b>'+PR[p].n+'</b></span><span class="ck">'+I("check")+'</span></button>'}
+document.getElementById("st").innerHTML=I(tret?"spark":(rest?"leaf":"spark"))+(tret?"Tretinoin night":r[3]);
+var sl="";for(var i=0;i<N;i++){var p=prod(S.w,S.d,i);sl+='<button class="slot'+(C[k(S.w,S.d,i)]?' done':'')+'" data-i="'+i+'"><span class="bottle">'+B(p)+'</span><span class="t"><small>'+I(lab[i][0])+lab[i][1]+'</small><b>'+PR[p].n+'</b></span><span class="ck">'+I("check")+'</span></button>'}
 document.getElementById("slots").innerHTML=sl;
+document.getElementById("tip").innerHTML=tret?'<b>Tretinoin night.</b> Wait until your face is fully dry, use a pea-sized amount, then moisturize. Skip azelaic acid tonight.':'<b>Azelaic night.</b> Apply your serum, then moisturize.';
 var n=cnt(S.w,S.d);
-document.getElementById("bar").style.width=(n/3*100)+"%";
-document.getElementById("pct").textContent=n+" / 3";
-document.getElementById("msg").textContent=n==3?(rest?"Rested and radiant":"Glowing, queen!"):n==0?(rest?"Easy day. Let your skin breathe.":"Tap each step as you go"):"Keep going, almost there!";
+document.getElementById("bar").style.width=(n/N*100)+"%";
+document.getElementById("pct").textContent=n+" / "+N;
+document.getElementById("msg").textContent=n==N?(rest?"Rested and radiant":"Glowing, queen!"):n==0?(rest?"Easy day. Let your skin breathe.":"Tap each step as you go"):"Keep going, almost there!";
+var tn="";D.forEach(function(x,i){tn+='<button data-t="'+i+'" class="'+(TN.indexOf(i)>-1?'on':'')+'">'+x+'</button>'});
+document.getElementById("tn").innerHTML=tn;
+document.getElementById("tc").textContent=TN.length+(TN.length==1?" night":" nights")+" a week";
 var sh="";ORDER.forEach(function(p){var u=uses(S.w,p).length;sh+='<button class="sh'+(S.f==p?' on':'')+'" data-p="'+p+'">'+B(p)+'<b>'+PR[p].s+'</b><small>'+PR[p].d+'</small><em>'+u+(u==1?' day':' days')+'</em></button>'});
 document.getElementById("shelf").innerHTML=sh;
 var tot=0;for(var d=0;d<7;d++)tot+=cnt(S.w,d);
-document.getElementById("prog").textContent="Week glow: "+tot+" / 21 steps";
+document.getElementById("prog").textContent="Week glow: "+tot+" / "+(7*N)+" steps";
 }
 document.getElementById("weeks").onclick=function(e){var b=e.target.closest("button");if(b){S.w=+b.dataset.w;save();render()}};
 document.getElementById("days").onclick=function(e){var b=e.target.closest("button");if(b){S.d=+b.dataset.d;render()}};
 document.getElementById("shelf").onclick=function(e){var b=e.target.closest("button");if(b){S.f=S.f==b.dataset.p?null:b.dataset.p;render()}};
+document.getElementById("tn").onclick=function(e){var b=e.target.closest("button");if(b){var d=+b.dataset.t,x=TN.indexOf(d);if(x>-1)TN.splice(x,1);else TN.push(d);TN.sort();save();render()}};
 document.getElementById("slots").onclick=function(e){var b=e.target.closest("button");if(b){var i=+b.dataset.i,q=k(S.w,S.d,i);C[q]=!C[q];save();var on=C[q];render();if(on){var n=document.querySelector('.slot[data-i="'+i+'"]');if(n)burst(n)}}};
-document.getElementById("reset").onclick=function(){for(var d=0;d<7;d++)for(var i=0;i<3;i++)delete C[k(S.w,d,i)];save();render()};
+document.getElementById("reset").onclick=function(){for(var d=0;d<7;d++)for(var i=0;i<N;i++)delete C[k(S.w,d,i)];save();render()};
 render();
 </script></body></html>
