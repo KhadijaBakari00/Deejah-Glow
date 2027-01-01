@@ -145,18 +145,17 @@ h3{font-family:"Fraunces",Georgia,serif;font-size:24px;margin:30px 0 2px;text-al
 </div>
 <script>
 var PR={
-G:{n:"Golden Glow exfoliating gel",s:"Golden Glow gel",d:"Turmeric, carrot, alpha arbutin"},
 GL:{n:"Golden Glow lotion",s:"Golden Glow lotion",d:"Carrot oil, turmeric, glutathione, SPF 55"},
 P:{n:"Plain moisturizer",s:"Plain moisturizer",d:"Right now: unrefined shea butter"},
 W:{n:"Plain gentle wash",s:"Plain gentle wash",d:"Right now: Dove. Swap it anytime"},
 A:{n:"Anua Azelaic Acid 10",s:"Anua Azelaic 10",d:"Azelaic acid and hyaluron serum, nightly"},
 T:{n:"Tretinoin gel",s:"Tretinoin gel",d:"Pea-sized, on a dry face"}};
-var ORDER=["G","GL","P","W","A","T"];
+var ORDER=["GL","P","W","A","T"];
 var DN=["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],D=["Mon","Tue","Wed","Thu","Fri","Sat","Sun"];
 var G="G",W="W",P="P",GL="GL",N=4;
 var R=[[
-[G,P,P,"Golden Glow wash"],[G,P,P,"Golden Glow wash"],[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"]],[
-[G,P,GL,"Golden Glow day"],[G,P,P,"Golden Glow wash"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"],[W,P,P,"Rest day"]]];
+[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,P,"Rest day"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"]],[
+[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"],[W,P,GL,"Golden Glow night lotion"],[W,P,P,"Rest day"],[W,P,P,"Rest day"]]];
 function I(n){return '<svg class="i"><use href="#'+n+'"/></svg>'}
 function B(p){return '<svg viewBox="0 0 60 100"><use href="#b-'+p+'"/></svg>'}
 var S={w:0,d:0,f:null},C={},TN=[0,3],lab=[["sun","Shower wash"],["sun","Morning lotion"],["moon","Night lotion"],["moon","Face night"]];
